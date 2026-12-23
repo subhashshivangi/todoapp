@@ -18,4 +18,4 @@ CREATE TABLE IF NOT EXISTS todos(
     user_id INT NOT NULL,
     CONSTRAINT fk_user_todo FOREIGN KEY (user_id) REFERENCES users(id)
 );
-INSERT INTO users (first_name, last_name, username, password) VALUES ('John', 'Smith', 'admin', 'Admin@123');
+INSERT INTO users (first_name, last_name, username, password) VALUES ('Admin', 'Admin', 'admin', 'Admin@456');
