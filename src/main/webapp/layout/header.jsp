@@ -25,7 +25,7 @@
                     <a class="nav-link active" aria-current="page" href="${pageContext.request.contextPath}/users">Users</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="${pageContext.request.contextPath}/todos">ToDos-Task</a>
+                    <a class="nav-link active" aria-current="page" href="${pageContext.request.contextPath}/todos">ToDos-Tasks</a>
                 </li>
                 <li class="nav-item dropdown">
                     <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
